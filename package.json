@@ -1,0 +1,47 @@
+{
+  "name": "vdot-calculator",
+  "version": "1.0.0",
+  "description": "VDOT Calculator based on Jack Daniels' Running Formula. Calculate VDOT from race results, get training paces and race predictions.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "vdot",
+    "running",
+    "daniels",
+    "calculator",
+    "training-paces",
+    "race-predictions",
+    "marathon",
+    "half-marathon",
+    "5k",
+    "10k",
+    "running-formula"
+  ],
+  "author": "Yury Khivrich",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hivrich/vdot-calculator"
+  },
+  "homepage": "https://stas.run/tools/vdot-calculator",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
